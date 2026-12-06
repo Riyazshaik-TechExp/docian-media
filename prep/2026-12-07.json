@@ -1,0 +1,13 @@
+{
+ "day": "2026-12-07",
+ "writer": "gemini",
+ "hook_style": "cold_open",
+ "angle": "missed_chance",
+ "summary": "A young designer in Vizag nearly loses her dream overseas design scholarship because her portfolio certificate is buried in phone clutter, then recovers it step-by-step using Docian AI.",
+ "ai_errors": [],
+ "ai_retry_errors": [
+  "te: banned_phrase:\\bnever lose\\b; te: not written in Telugu; en: banned_phrase:\\bnever lose\\b",
+  "te: not written in Telugu",
+  "te: not written in Telugu"
+ ]
+}

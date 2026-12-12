@@ -1,0 +1,17 @@
+{
+ "day": "2026-12-14",
+ "writer": "bank",
+ "hook_style": "cold_open",
+ "angle": "fear_of_loss",
+ "summary": "Anjali, a homemaker from Lucknow: interview certificates",
+ "ai_errors": [
+  "te: not written in Telugu",
+  "no ending scene; features missing: phone_search,scan_insights,save_dates,reminders,encrypted_vault,smart_folders,chat_get_docs,ask_in_language",
+  "te: not written in Telugu"
+ ],
+ "ai_retry_errors": [
+  "features missing: phone_search,scan_insights,save_dates,reminders,encrypted_vault,smart_folders,chat_get_docs,ask_in_language",
+  "te: not written in Telugu",
+  "te: not written in Telugu"
+ ]
+}

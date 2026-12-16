@@ -5,8 +5,5 @@
  "angle": "public_shame",
  "summary": "Naveen faces public humiliation in a crowded bank queue when his shop insurance is missing, but Docian AI helps him recover, manage, and verify it instantly to save his business loan.",
  "ai_errors": [],
- "ai_retry_errors": [
-  "te: not written in Telugu",
-  "te: not written in Telugu"
- ]
+ "ai_retry_errors": null
 }

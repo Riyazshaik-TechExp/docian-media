@@ -1,0 +1,13 @@
+{
+ "day": "2026-12-18",
+ "writer": "gemini",
+ "hook_style": "question",
+ "angle": "silent_risk",
+ "summary": "A freelance designer in Pune finds his vehicle insurance expired quietly and fixes it instantly using Docian AI.",
+ "ai_errors": [],
+ "ai_retry_errors": [
+  "te: not written in Telugu",
+  "te: banned_phrase:\\bnever lose\\b; te: not written in Telugu; en: banned_phrase:\\bnever lose\\b",
+  "te: not written in Telugu"
+ ]
+}

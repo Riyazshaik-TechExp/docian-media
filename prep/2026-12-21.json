@@ -1,0 +1,17 @@
+{
+ "day": "2026-12-21",
+ "writer": "bank",
+ "hook_style": "cold_open",
+ "angle": "family_duty",
+ "summary": "Priya, a nurse from Pune: traffic check",
+ "ai_errors": [
+  "te: not written in Telugu",
+  "problem:te screen text too long; feature:te screen text too long; feature:te screen text too long; feature:te screen text too long; feature:te screen text too long; feature:te screen text too long; feature:te screen text too long; feature:t",
+  "scene cta has no picture"
+ ],
+ "ai_retry_errors": [
+  "te: not written in Telugu",
+  "te: not written in Telugu",
+  "te: not written in Telugu"
+ ]
+}

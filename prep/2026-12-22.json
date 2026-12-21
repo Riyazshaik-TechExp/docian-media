@@ -1,0 +1,13 @@
+{
+ "day": "2026-12-22",
+ "writer": "gemini",
+ "hook_style": "flash_forward",
+ "angle": "trust",
+ "summary": "A young bakery owner in Vijayawada nearly loses her commercial space rental agreement during a sudden inspection, but recovers it step-by-step using Docian AI.",
+ "ai_errors": [],
+ "ai_retry_errors": [
+  "Gemini models are unavailable right now: gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporar",
+  "AI did not return valid JSON",
+  "te: not written in Telugu"
+ ]
+}

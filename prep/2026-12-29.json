@@ -1,0 +1,11 @@
+{
+ "day": "2026-12-29",
+ "writer": "gemini",
+ "hook_style": "flash_forward",
+ "angle": "public_shame",
+ "summary": "A young food safety officer in Mysuru nearly fails a major municipal canteen audit when her certification bond is missing in front of the stern municipal commissioner, but recovers it step-by-step using Docian AI.",
+ "ai_errors": [],
+ "ai_retry_errors": [
+  "problem:en line too long; te: not written in Telugu"
+ ]
+}

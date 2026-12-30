@@ -1,0 +1,13 @@
+{
+ "day": "2026-12-31",
+ "writer": "gemini",
+ "hook_style": "pov",
+ "angle": "missed_chance",
+ "summary": "A young corporate analyst in Hyderabad nearly loses her dream international fellowship slot because her grant verification certificate is buried in WhatsApp clutter, but recovers it step-by-step using Docian AI.",
+ "ai_errors": [],
+ "ai_retry_errors": [
+  "Gemini models are unavailable right now: gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporar",
+  "feature:en missing words; te: not written in Telugu",
+  "Gemini models are unavailable right now: gemini-3.5-flash-lite: HTTP 503 This model is currently experiencing high demand. Spikes in demand are usually temporar"
+ ]
+}
